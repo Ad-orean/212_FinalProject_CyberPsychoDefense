@@ -67,7 +67,7 @@ public class LevelManager : MonoBehaviour
         var wave = currentLevel.waves[currentWaveIndex];
         if (waveManager != null)
         {
-            waveManager.StartWave(wave.bloonCount, wave.spawnInterval);
+            waveManager.StartWave(wave.bloonCount, wave.spawnInterval, wave.bloonSpeed);
         }
 
         currentWaveIndex++;

@@ -14,7 +14,6 @@ public class Tower : MonoBehaviour
         if (type == null) return;
         range = type.range;
         fireRate = type.fireRate;
-        // damage is handled by the Projectile prefab
     }
 
     void Update()

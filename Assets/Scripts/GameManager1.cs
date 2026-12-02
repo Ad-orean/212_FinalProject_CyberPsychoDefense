@@ -15,7 +15,7 @@ public class GameManager : MonoBehaviour
 
     void Awake()
     {
-        Application.targetFrameRate = -1; // Kaelan's contribution
+        Application.targetFrameRate = -1;
         if (Instance == null)
             Instance = this;
         else

@@ -7,7 +7,6 @@ public class LevelData : ScriptableObject
     public string levelName = "Level 1";
     public int startingMoney = 650;
     public int startingLives = 40;
-    public int totalWaves = 10;
 
     [System.Serializable]
     public class Wave
@@ -19,5 +18,4 @@ public class LevelData : ScriptableObject
     }
 
     public List<Wave> waves = new List<Wave>();
-    public GameObject mapPrefab;
 }
