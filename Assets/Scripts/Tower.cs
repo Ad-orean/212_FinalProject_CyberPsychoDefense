@@ -9,6 +9,14 @@ public class Tower : MonoBehaviour
 
     private float shotPool = 0f;
 
+    public void Initialize(TowerType type)
+    {
+        if (type == null) return;
+        range = type.range;
+        fireRate = type.fireRate;
+        // damage is handled by the Projectile prefab
+    }
+
     void Update()
     {
         Enemy target = GetTarget();

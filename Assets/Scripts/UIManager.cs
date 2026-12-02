@@ -13,6 +13,7 @@ public class UIManager : MonoBehaviour
 
         GameManager.Instance.onMoneyChanged.AddListener(UpdateUI);
         GameManager.Instance.onLivesChanged.AddListener(UpdateUI);
+        GameManager.Instance.onWaveChanged.AddListener(UpdateUI);
         UpdateUI();
     }
 

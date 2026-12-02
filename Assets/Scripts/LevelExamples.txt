@@ -1,0 +1,17 @@
+// Example level data you can copy into LevelManager's levels list in the Inspector
+// Or create ScriptableObject assets from the LevelData script.
+
+// Level 1 - Easy
+// startingMoney: 650
+// waves:
+//   Wave 1: 15 bloons, 0.6s interval, reward 80
+//   Wave 2: 20 bloons, 0.5s, reward 100
+//   Wave 3: 25 bloons, 0.45s, reward 120
+
+// Level 2 - Medium
+// startingMoney: 550
+// waves: denser, faster
+
+// Level 3 - Hard
+// startingMoney: 500
+// more waves, higher speed

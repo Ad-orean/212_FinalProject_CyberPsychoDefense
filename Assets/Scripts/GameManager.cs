@@ -11,11 +11,11 @@ public class GameManager : MonoBehaviour
 
     public UnityEvent onMoneyChanged;
     public UnityEvent onLivesChanged;
+    public UnityEvent onWaveChanged;
 
     void Awake()
-
     {
-    Application.targetFrameRate = -1;//Kaelans Contributiion
+        Application.targetFrameRate = -1; // Kaelan's contribution
         if (Instance == null)
             Instance = this;
         else
@@ -48,12 +48,15 @@ public class GameManager : MonoBehaviour
             GameOver();
     }
 
+    public void SetWave(int wave)
+    {
+        currentWave = wave;
+        onWaveChanged?.Invoke();
+    }
+
     void GameOver()
     {
         Debug.Log("Game Over");
         Time.timeScale = 0f;
-
-        
     }
-    
 }

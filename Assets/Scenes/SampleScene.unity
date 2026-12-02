@@ -774,13 +774,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WaveManager
   waves:
-  - enemyPrefab: {fileID: 4176582618985452801, guid: fa264b1053ca4af4fbcdce714d8de51b, type: 3}
+  - enemyPrefab: {fileID: 7987579572315010562, guid: 818b1e0f616f0a742814c6609956885b, type: 3}
     count: 10
     spawnDelay: 3
-  - enemyPrefab: {fileID: 4176582618985452801, guid: fa264b1053ca4af4fbcdce714d8de51b, type: 3}
+  - enemyPrefab: {fileID: 7987579572315010562, guid: 818b1e0f616f0a742814c6609956885b, type: 3}
     count: 25
     spawnDelay: 3
-  - enemyPrefab: {fileID: 4176582618985452801, guid: fa264b1053ca4af4fbcdce714d8de51b, type: 3}
+  - enemyPrefab: {fileID: 7987579572315010562, guid: 818b1e0f616f0a742814c6609956885b, type: 3}
     count: 50
     spawnDelay: 3
   waypoints:
