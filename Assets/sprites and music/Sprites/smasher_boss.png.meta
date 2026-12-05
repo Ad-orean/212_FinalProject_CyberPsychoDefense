@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: 36fa6a69ad1b0b34f9d2c4f3f9c699eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8967785361930232939
+    second: smasher_boss_0
+  - first:
+      213: 7350830125127252321
+    second: smasher_boss_1
+  - first:
+      213: 1218542955276667575
+    second: smasher_boss_2
+  - first:
+      213: -283907728165334731
+    second: smasher_boss_3
+  - first:
+      213: 7888345048677174812
+    second: smasher_boss_4
+  - first:
+      213: 6343359592471292608
+    second: smasher_boss_5
+  - first:
+      213: -2722705601846379264
+    second: smasher_boss_6
+  - first:
+      213: 8943741247524374395
+    second: smasher_boss_7
+  - first:
+      213: 7968998930062347239
+    second: smasher_boss_8
+  - first:
+      213: 2897637963545565914
+    second: smasher_boss_9
+  - first:
+      213: 3268607824231369046
+    second: smasher_boss_10
+  - first:
+      213: 831065230643448733
+    second: smasher_boss_11
+  - first:
+      213: 4184328533004488514
+    second: smasher_boss_12
+  - first:
+      213: -2943391104825837547
+    second: smasher_boss_13
+  - first:
+      213: -5467450867637769167
+    second: smasher_boss_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: smasher_boss_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 216
+        width: 120
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b53380ab60c8380800000000000000
+      internalID: -8967785361930232939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_1
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 215
+        width: 115
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169337c6d05630660800000000000000
+      internalID: 7350830125127252321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_2
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 212
+        width: 116
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba02d89c5229e010800000000000000
+      internalID: 1218542955276667575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_3
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 212
+        width: 108
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53197b9ec6b5f0cf0800000000000000
+      internalID: -283907728165334731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_4
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 212
+        width: 111
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e4d1c0708097d60800000000000000
+      internalID: 7888345048677174812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_5
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 212
+        width: 114
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca61d7d0f3280850800000000000000
+      internalID: 6343359592471292608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_6
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 212
+        width: 117
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00dfafd3ea1073ad0800000000000000
+      internalID: -2722705601846379264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_7
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 212
+        width: 117
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7703b5574d8e1c70800000000000000
+      internalID: 8943741247524374395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_8
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 212
+        width: 116
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb85d92e42979e60800000000000000
+      internalID: 7968998930062347239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_9
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 212
+        width: 114
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adad1d0206a763820800000000000000
+      internalID: 2897637963545565914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_10
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 212
+        width: 116
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6598f519f7d6c5d20800000000000000
+      internalID: 3268607824231369046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_11
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 212
+        width: 110
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b4ea19c69888b00800000000000000
+      internalID: 831065230643448733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_12
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 212
+        width: 131
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f834991a8b11a30800000000000000
+      internalID: 4184328533004488514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_13
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 212
+        width: 124
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518bfc98269f627d0800000000000000
+      internalID: -2943391104825837547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smasher_boss_14
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 212
+        width: 119
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cac875766bf14b0800000000000000
+      internalID: -5467450867637769167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      smasher_boss_0: -8967785361930232939
+      smasher_boss_1: 7350830125127252321
+      smasher_boss_10: 3268607824231369046
+      smasher_boss_11: 831065230643448733
+      smasher_boss_12: 4184328533004488514
+      smasher_boss_13: -2943391104825837547
+      smasher_boss_14: -5467450867637769167
+      smasher_boss_2: 1218542955276667575
+      smasher_boss_3: -283907728165334731
+      smasher_boss_4: 7888345048677174812
+      smasher_boss_5: 6343359592471292608
+      smasher_boss_6: -2722705601846379264
+      smasher_boss_7: 8943741247524374395
+      smasher_boss_8: 7968998930062347239
+      smasher_boss_9: 2897637963545565914
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
