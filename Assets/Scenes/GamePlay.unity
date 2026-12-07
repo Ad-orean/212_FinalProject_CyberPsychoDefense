@@ -151,9 +151,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b730e57bc54fad438804a26867663fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
-  moneyText: {fileID: 0}
-  livesText: {fileID: 0}
-  waveText: {fileID: 0}
 --- !u!114 &180886893
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1937,6 +1934,51 @@ Transform:
   - {fileID: 1721578382}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1059196034
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1059196036}
+  - component: {fileID: 1059196035}
+  m_Layer: 0
+  m_Name: CombatMusic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1059196035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059196034}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b822a7f56503f14abafb69573a235b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TitleMusic
+  titleMusic: {fileID: 8300000, guid: ca26ff4eba895d24c8c8fe645c46fa08, type: 3}
+--- !u!4 &1059196036
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1059196034}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 315.534, y: 709.6127, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1103035406
 GameObject:
   m_ObjectHideFlags: 0
@@ -3012,8 +3054,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -200}
-  m_SizeDelta: {x: 400, y: 100}
+  m_AnchoredPosition: {x: 302, y: -175}
+  m_SizeDelta: {x: 400, y: 102.9481}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1501101844
 MonoBehaviour:
@@ -3414,9 +3456,9 @@ RectTransform:
   - {fileID: 1953534465}
   m_Father: {fileID: 180886896}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -556, y: 317.3}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 109.29999, y: -89.10004}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1644023467
@@ -5006,7 +5048,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -7.6, y: 1.5}
+  m_AnchoredPosition: {x: -7.600006, y: 1.5}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1953534466
@@ -5960,11 +6002,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1319029291509929127, guid: edebbb7181d4a0a4684482929cdd760c, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 155
+      value: 152.29999
       objectReference: {fileID: 0}
     - target: {fileID: 1319029291509929127, guid: edebbb7181d4a0a4684482929cdd760c, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -177
+      value: -207.40002
       objectReference: {fileID: 0}
     - target: {fileID: 1319029291509929127, guid: edebbb7181d4a0a4684482929cdd760c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -6061,11 +6103,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8877333019335450842, guid: 74ede40f11bf8614a9d4f4d151b6ec94, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 135
+      value: 132.29999
       objectReference: {fileID: 0}
     - target: {fileID: 8877333019335450842, guid: 74ede40f11bf8614a9d4f4d151b6ec94, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -95
+      value: -125.400024
       objectReference: {fileID: 0}
     - target: {fileID: 8877333019335450842, guid: 74ede40f11bf8614a9d4f4d151b6ec94, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -6154,11 +6196,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3093665033059224243, guid: 583b93daed979ab48ad820566408d654, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 148
+      value: 145.3
       objectReference: {fileID: 0}
     - target: {fileID: 3093665033059224243, guid: 583b93daed979ab48ad820566408d654, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -139
+      value: -169.4
       objectReference: {fileID: 0}
     - target: {fileID: 3093665033059224243, guid: 583b93daed979ab48ad820566408d654, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -6204,3 +6246,4 @@ SceneRoots:
   - {fileID: 964709919}
   - {fileID: 1783386541}
   - {fileID: 1575232481}
+  - {fileID: 1059196036}

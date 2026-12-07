@@ -1,6 +1,9 @@
 using UnityEngine;
 using System.Collections.Generic;
 
+/// <summary>
+/// Loads levels, switches backgrounds/paths/camera color, and manages waves.
+/// </summary>
 public class LevelManager : MonoBehaviour
 {
     public static LevelManager Instance;
@@ -71,12 +74,12 @@ public class LevelManager : MonoBehaviour
             gameManager.onLivesChanged?.Invoke();
         }
 
-        // Switch backgrounds
+        // Enable only the matching background
         if (backgroundLevel1 != null) backgroundLevel1.SetActive(index == 0);
         if (backgroundLevel2 != null) backgroundLevel2.SetActive(index == 1);
         if (backgroundLevel3 != null) backgroundLevel3.SetActive(index == 2);
 
-        // Switch paths
+        // Enable only the matching path
         if (pathLevel1 != null) pathLevel1.SetActive(index == 0);
         if (pathLevel2 != null) pathLevel2.SetActive(index == 1);
         if (pathLevel3 != null) pathLevel3.SetActive(index == 2);
@@ -84,7 +87,7 @@ public class LevelManager : MonoBehaviour
         UpdateWaveManagerPath(index);
         ClearTowers();
 
-        // Change camera background color
+        // Update camera background color
         if (mainCam != null)
         {
             if (index == 0) mainCam.backgroundColor = cameraColorLevel1;
@@ -108,9 +111,7 @@ public class LevelManager : MonoBehaviour
         {
             Path pathScript = activePath.GetComponent<Path>();
             if (pathScript != null && pathScript.waypoints != null)
-            {
                 waveManager.waypoints = pathScript.waypoints.ToArray();
-            }
         }
     }
 
@@ -118,9 +119,7 @@ public class LevelManager : MonoBehaviour
     {
         GameObject[] towers = GameObject.FindGameObjectsWithTag("Tower");
         foreach (GameObject tower in towers)
-        {
             Destroy(tower);
-        }
     }
 
     public void StartNextWave()
@@ -134,9 +133,7 @@ public class LevelManager : MonoBehaviour
 
         var wave = currentLevel.waves[currentWaveIndex];
         if (waveManager != null)
-        {
             waveManager.StartWave(wave.bloonCount, wave.spawnInterval, wave.bloonSpeed, this);
-        }
 
         currentWaveIndex++;
         if (gameManager != null)

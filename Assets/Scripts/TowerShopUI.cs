@@ -2,6 +2,9 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
+/// <summary>
+/// Builds shop buttons from the available tower list.
+/// </summary>
 public class TowerShopUI : MonoBehaviour
 {
     public TowerPlacementManager placementManager;

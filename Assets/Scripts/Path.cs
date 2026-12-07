@@ -1,6 +1,9 @@
 using UnityEngine;
 using System.Collections.Generic;
 
+/// <summary>
+/// Stores waypoints and draws the path in the editor.
+/// </summary>
 public class Path : MonoBehaviour
 {
     public List<Transform> waypoints = new List<Transform>();

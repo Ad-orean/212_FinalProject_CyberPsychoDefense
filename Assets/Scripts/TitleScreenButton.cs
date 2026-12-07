@@ -11,7 +11,5 @@ public class TitleScreenButtons : MonoBehaviour
     public void QuitGame()
     {
         Application.Quit();
-        // For testing in the editor:
-        // UnityEditor.EditorApplication.isPlaying = false;
     }
 }

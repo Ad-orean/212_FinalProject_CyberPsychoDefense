@@ -2,6 +2,10 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Events;
 
+/// <summary>
+/// Tracks money, lives, wave, and level. Handles scene transitions for win/lose.
+/// Survives scene loads.
+/// </summary>
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance;
@@ -17,6 +21,7 @@ public class GameManager : MonoBehaviour
 
     void Awake()
     {
+        // Keep a single persistent instance
         if (Instance == null)
         {
             Instance = this;
@@ -70,6 +75,7 @@ public class GameManager : MonoBehaviour
         SceneManager.LoadScene("VictoryScreen");
     }
 
+    /// <summary>Resets values so a new run starts clean.</summary>
     public void ResetGame()
     {
         money = 200;

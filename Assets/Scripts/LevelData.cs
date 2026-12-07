@@ -1,6 +1,9 @@
 using UnityEngine;
 using System.Collections.Generic;
 
+/// <summary>
+/// Data container for one level (money, lives, and waves).
+/// </summary>
 [CreateAssetMenu(fileName = "NewLevel", menuName = "TowerDefense/Level Data")]
 public class LevelData : ScriptableObject
 {

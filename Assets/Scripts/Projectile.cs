@@ -1,5 +1,8 @@
 using UnityEngine;
 
+/// <summary>
+/// Homing projectile that deals damage on impact.
+/// </summary>
 public class Projectile : MonoBehaviour
 {
     public float speed = 8f;

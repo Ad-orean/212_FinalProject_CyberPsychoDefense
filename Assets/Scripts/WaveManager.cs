@@ -1,6 +1,9 @@
 using System.Collections;
 using UnityEngine;
 
+/// <summary>
+/// Spawns enemies for the current wave and reports when the wave is cleared.
+/// </summary>
 public class WaveManager : MonoBehaviour
 {
     public Transform[] waypoints;
@@ -41,6 +44,7 @@ public class WaveManager : MonoBehaviour
 
         GameObject prefabToUse = defaultEnemyPrefab;
 
+        // Pick level-specific enemy if assigned
         if (GameManager.Instance != null)
         {
             int level = GameManager.Instance.currentLevel;

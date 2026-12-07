@@ -1,6 +1,9 @@
 using UnityEngine;
 using TMPro;
 
+/// <summary>
+/// Keeps the money, lives, and wave UI text updated.
+/// </summary>
 public class UIManager : MonoBehaviour
 {
     public TextMeshProUGUI moneyText;
