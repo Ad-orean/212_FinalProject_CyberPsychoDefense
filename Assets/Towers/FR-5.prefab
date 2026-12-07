@@ -82,7 +82,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 7730478372224141104, guid: 7440b8d8e247af5498a9b3d18675be96, type: 3}
   m_Color: {r: 0.897277, g: 0.18640473, b: 0.91194963, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -109,3 +109,5 @@ MonoBehaviour:
   fireRate: 5
   projectilePrefab: {fileID: 7780269930316418252, guid: ab344894ddc7e6f4bb81fa0a93fdce25, type: 3}
   firePoint: {fileID: 6756093380656358348}
+  shootSound: {fileID: 0}
+  audioSource: {fileID: 0}
