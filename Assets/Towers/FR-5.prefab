@@ -109,5 +109,5 @@ MonoBehaviour:
   fireRate: 5
   projectilePrefab: {fileID: 7780269930316418252, guid: ab344894ddc7e6f4bb81fa0a93fdce25, type: 3}
   firePoint: {fileID: 6756093380656358348}
-  shootSound: {fileID: 0}
+  shootSound: {fileID: 8300000, guid: 69c2fee86dd1def448d7bf3c0edd532e, type: 3}
   audioSource: {fileID: 0}
