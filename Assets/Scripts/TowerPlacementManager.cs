@@ -112,6 +112,7 @@ public class TowerPlacementManager : MonoBehaviour
             towerComp.Initialize(selectedTower);
 
             Debug.Log($"Placed {selectedTower.towerName} at {mousePos}");
+            CancelPlacement();
         }
         else
         {
